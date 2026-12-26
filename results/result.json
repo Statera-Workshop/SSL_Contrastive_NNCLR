@@ -1,0 +1,17 @@
+{
+ "name": "sslb_nnclr",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.9046,
+ "chance": 0.773,
+ "first10_loss": 2.61257,
+ "last10_loss": 0.77705,
+ "gpu_h": 0.14,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 09:30",
+ "notes": "NNCLR (Dwibedi et al. 2021): positive = nearest neighbour of the view-1 embedding in a support queue (8192), symmetric InfoNCE (tau 0.1), predictor MLP; 4000 steps x 128 crops; seed 777"
+}
